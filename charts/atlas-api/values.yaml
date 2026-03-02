@@ -1,5 +1,5 @@
 replicaCount: 2
 resources:
   limits:
-    memory: 512Mi
+    memory: 1Gi
     cpu: 500m
